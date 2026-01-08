@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Menekşe Kafe</title>
+<style>
+  
+
+  #qr-code-container {
+  position: fixed;            
+  bottom: 20px;               
+  left: 50%;                
+  transform: translateX(-50%);
+  z-index: 1000;              
+}
+
+
+html, body {margin: 0; padding: 0; width: 100%;height: 100%;}
+
+
+.bg {position: fixed;    top: 0;left: 0;width: 100vw;height: 100vh;object-fit: cover;   z-index: -1;         }
+
+body{margin:0;font-family: 'Quicksand', sans-serif;;background:#f2f2f2}
+header{background:#118bfd;color:rgb(255, 255, 255);text-align:center;padding:30px}
+nav{text-align:center;padding:30px}
+a{display:inline-block;margin:10px;padding:15px 25px;background:#ffffff;color:rgb(29, 84, 167);text-decoration:none;border-radius:8px;font-size:18px;}
+@media(max-width:700px){
+    a{display:block}
+}
+
+
+
+</style>
+</head>
+<body>
+<img src="resimler/arkaplan8.jpg" class="bg" alt="arka plan">     
+    
+   
+      
+<div id="qr-code-container">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://kullaniciadi.github.io/Menekse-Kafe/" alt="QR Kod">
+  </div>
+   
+<header>
+<h1>Menekşe Kafe</h1>
+<p>Dijital Menü</p>
+</header>
+
+<nav>
+<a href="sicak.html">Sıcak İçecekler</a>
+<a href="soguk.html">Soğuk İçecekler</a>
+<a href="tatli.html">Tatlılar</a>
+<a href="yemek.html">Yemek</a>
+<a href="nargile.html">Nargile</a>
+<a href="oyun.html">Oyunlar</a>
+<a href="wifi.html">Wi-Fi</a>
+<a href="hakkimizda.html">Hakkımızda</a>
+<a href="ulasim.html">Ulaşım</a>
+
+</nav>
+
+</body>
+</html>
